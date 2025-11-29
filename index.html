@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocery Products</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      padding: 20px;
+      height:100%;
+      width:100%
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .product-card {
+      width: 220px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .product-image {
+      width: 100%;
+      display: block;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product-title {
+      font-size: 1.1rem;
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .product-price {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #2a9d8f;
+      margin-bottom: 15px;
+    }
+
+    .add-to-cart {
+      background-color: #e76f51;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .add-to-cart:hover {
+      background-color: #d1495b;
+    }
+
+    @media (max-width: 500px) {
+      .product-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center; color:#f81b1b;">HS PROVISION STORES</h1>
+  <div class="product-grid">
+
+    <!-- Dal -->
+     
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFYVODeHYZEy8axJvMMUtGzunAyLx3CF95fQ&s" 
+           alt="Dal" class="product-image">
+      <div class="product-info">
+        <h3 class="product-title">Dal</h3>
+        <p class="product-price">₹120 / kg</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Aata -->
+    <div class="product-card">
+      <img src="https://5.imimg.com/data5/ANDROID/Default/2021/3/LB/GS/QA/105615852/images-5-jpeg-500x500.jpeg" 
+           alt="Aata" class="product-image">
+      <div class="product-info">
+        <h3 class="product-title">Aata</h3>
+        <p class="product-price">₹40 / kg</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Sugar -->
+    <div class="product-card">
+      <img src="https://media.istockphoto.com/id/1287871932/photo/granulated-white-cane-sugar-in-a-sack-with-a-scoop.jpg?s=612x612&w=0&k=20&c=BTRAQen1dZVsLhOjSZV50mMCyGM1xz9y2nVHCmpWlhg=" 
+           alt="Sugar" class="product-image">
+      <div class="product-info">
+        <h3 class="product-title">Sugar</h3>
+        <p class="product-price">₹50 / kg</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Masala -->
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5mJpGeam9HIINmq63r1_5KoZpEtLals2YzA&s" 
+           alt="Masala" class="product-image">
+      <div class="product-info">
+        <h3 class="product-title">Masala</h3>
+        <p class="product-price">₹200 / 250g</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
